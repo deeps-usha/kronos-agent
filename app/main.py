@@ -1,4 +1,9 @@
 from app.agents.assistant import Assistant
+from app.state.conversation import ConversationState
+
+state = ConversationState()
+
+print(state)
 
 
 def main():
