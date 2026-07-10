@@ -10,15 +10,15 @@ class ProductTool:
 
     def __init__(self):
         self.products: List[str] = [
-            Product("Kronos Bar", "Chocolate", 4.50),
-            Product("Kronos Crunch", "Chocolate", 5.25),
-            Product("Atlas Almond Clusters", "Nuts", 7.80),
-            Product("Titan's Trail Mix", "Trail Mix", 8.10),
-            Product("Titan's Trail Mix Bar", "Trail Mix", 5.80),
-            Product("Zeus's Thunderbolt", "Chocolate", 6.20),
-            Product("Helios Heat", "Spicy", 5.95),
-            Product("Artemis Arrows", "Fruit", 4.95),
-            Product("Poseidon's Pearls", "Candy", 3.95),
+            Product(name="Kronos Bar", category="Chocolate", price=4.50),
+            Product(name="Kronos Crunch", category="Chocolate", price=5.25),
+            Product(name="Atlas Almond Clusters", category="Nuts", price=7.80),
+            Product(name="Titan's Trail Mix", category="Trail Mix", price=8.10),
+            Product(name="Titan's Trail Mix Bar", category="Trail Mix",price=5.80),
+            Product(name="Zeus's Thunderbolt", category="Chocolate", price=6.20),
+            Product(name="Helios Heat", category="Spicy", price=5.95),
+            Product(name="Artemis Arrows",category= "Fruit", price=4.95),
+            Product(name="Poseidon's Pearls", category="Candy", price=3.95),
         ]
 
     def validate_product(self, product_name : str) -> bool:

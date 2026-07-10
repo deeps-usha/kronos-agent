@@ -1,7 +1,7 @@
-from dataclasses import dataclass
+from pydantic import BaseModel
 
-@dataclass
-class Product:
+
+class Product(BaseModel):
     name: str
     category: str
     price: float
